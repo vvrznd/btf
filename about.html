@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="О неофициальном художественном архиве Beyond the Fog, источниках изображений и принципах атрибуции.">
+  <title>О проекте — Beyond the Fog</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('btf-theme');
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+      } catch (error) { /* Тема по умолчанию остаётся тёмной. */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="Beyond the Fog — главная">
+        <span class="brand__sigil" aria-hidden="true"><i></i></span>
+        <span class="brand__text"><b>BEYOND</b><em>THE FOG</em></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+      <nav class="site-nav" id="main-nav" aria-label="Основная навигация">
+        <a class="nav__link " href="index.html" >Главная</a>
+        <a class="nav__link " href="gallery.html" >Галерея</a>
+        <a class="nav__link " href="characters.html" >Персонажи</a>
+        <a class="nav__link " href="bosses.html" >Боссы</a>
+        <a class="nav__link " href="worlds.html" >Миры</a>
+        <a class="nav__link " href="artifacts.html" >Артефакты</a>
+        <a class="nav__link is-active" href="about.html" aria-current=page>О проекте</a>
+      </nav>
+      <div class="header-tools">
+        <button class="theme-toggle" type="button" aria-label="Переключить тему" aria-pressed="false" title="Переключить тему"><span class="theme-toggle__icon" aria-hidden="true">☾</span></button>
+      </div>
+    </div>
+  </header>
+<main id="main">
+  <section class="page-intro page-wrap">
+    <div class="collection__meta"><span>07 / О ПРОЕКТЕ</span><span>BEYOND THE FOG</span></div>
+    <p class="eyebrow">ЗАМЫСЕЛ И ПРИНЦИПЫ</p>
+    <h1>Архив, который<br><i>смотрит глубже.</i></h1>
+    <p class="page-intro__lead">Beyond the Fog — неофициальный учебный интернет-ресурс, объединяющий визуальные материалы Dark Souls и Elden Ring в единой навигационной системе.</p>
+  </section>
+  <section class="about-layout page-wrap">
+    <div class="about-layout__main">
+      <p class="eyebrow">01 / НАЗНАЧЕНИЕ</p>
+      <h2>Не справочник прохождения.<br><i>Архив визуального языка.</i></h2>
+      <p>Ресурс предназначен для последовательного просмотра художественных материалов двух игровых серий. В центре внимания — дизайн окружения, пластика персонажей, визуальные образы противников и предметный дизайн.</p>
+      <p>Материалы сгруппированы по типам и игровой вселенной. Поиск и фильтрация помогают находить работы по названию, категории и игре, а просмотр в увеличенном виде позволяет изучать изображения отдельно от каталога.</p>
+      <div class="about-note"><span>ПРИНЦИП АРХИВА</span><p>Каждое изображение снабжено названием и категорией. Для материалов с установленным происхождением приведена ссылка на источник; отдельно отмечено изображение, предоставленное пользователем. Игровые материалы не выдаются за авторские работы сайта.</p></div>
+    </div>
+    <aside class="about-facts">
+      <div><span>ФОРМАТ</span><b>Многостраничный<br>интернет-ресурс</b></div>
+      <div><span>ТЕХНОЛОГИИ</span><b>HTML5 · CSS3<br>JavaScript</b></div>
+      <div><span>КОЛЛЕКЦИИ</span><b>Dark Souls<br>Elden Ring</b></div>
+      <div><span>НАЗНАЧЕНИЕ</span><b>Просмотр и<br>поиск материалов</b></div>
+    </aside>
+  </section>
+  <section class="sources-section page-wrap">
+    <div class="section-heading"><div><p class="eyebrow">02 / ПРОИСХОЖДЕНИЕ МАТЕРИАЛОВ</p><h2>Источники <i>и атрибуция</i></h2></div></div>
+    <div class="source-list">
+      <a href="https://www.fromsoftware.jp/ww/" target="_blank" rel="noopener"><span>01</span><b>FromSoftware</b><small>Разработчик игровых серий</small><em>↗</em></a>
+      <a href="https://en.bandainamcoent.eu/" target="_blank" rel="noopener"><span>02</span><b>Bandai Namco</b><small>Издатель и официальный медиа-ресурс</small><em>↗</em></a>
+      <a href="https://www.cookandbecker.com/en/catalog/videogame/dark-souls-iii" target="_blank" rel="noopener"><span>03</span><b>Cook & Becker</b><small>Коллекция официального концепт-арта Dark Souls</small><em>↗</em></a>
+      <a href="https://www.creativeuncut.com/" target="_blank" rel="noopener"><span>04</span><b>Creative Uncut</b><small>Каталог игрового арта и концепт-материалов</small><em>↗</em></a>
+    </div>
+  </section>
+  <section class="feedback-section page-wrap">
+    <div class="feedback-section__copy"><p class="eyebrow">03 / ОБРАТНАЯ СВЯЗЬ</p><h2>Предложить материал<br><i>для архива.</i></h2><p>Демонстрационная форма проверяет введённые данные на стороне браузера. Отправка на сервер в рамках проекта не предусмотрена.</p></div>
+    <form class="feedback-form" data-feedback-form novalidate>
+      <label>Ваше имя<input name="name" type="text" autocomplete="name" minlength="2" required placeholder="Как к вам обращаться"></label>
+      <label>Электронная почта<input name="email" type="email" autocomplete="email" required placeholder="name@example.com"></label>
+      <label>Комментарий<textarea name="message" rows="4" minlength="10" required placeholder="Какой материал стоит добавить?"></textarea></label>
+      <button class="button-link button-link--dark" type="submit"><span>Проверить и отправить</span><b aria-hidden="true">↗</b></button>
+      <p class="form-status" data-form-status role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+  <footer class="site-footer">
+    <div class="site-footer__main">
+      <a class="brand brand--footer" href="index.html" aria-label="Beyond the Fog — главная">
+        <span class="brand__sigil" aria-hidden="true"><i></i></span>
+        <span class="brand__text"><b>BEYOND</b><em>THE FOG</em></span>
+      </a>
+      <p class="site-footer__note">Неофициальный художественный архив по игровым мирам Dark Souls и Elden Ring.</p>
+      <a class="footer-link" href="about.html">О проекте <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 · BEYOND THE FOG</span>
+      <span>Все права на игровые материалы принадлежат их правообладателям.</span>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+</body>
+</html>

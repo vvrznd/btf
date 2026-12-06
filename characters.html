@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="Герои, странники и хранители миров. Исследуйте, как костюм, форма и свет создают характер.">
+  <title>Лица и силуэты — Beyond the Fog</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('btf-theme');
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+      } catch (error) { /* Тема по умолчанию остаётся тёмной. */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="Beyond the Fog — главная">
+        <span class="brand__sigil" aria-hidden="true"><i></i></span>
+        <span class="brand__text"><b>BEYOND</b><em>THE FOG</em></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+      <nav class="site-nav" id="main-nav" aria-label="Основная навигация">
+        <a class="nav__link " href="index.html" >Главная</a>
+        <a class="nav__link " href="gallery.html" >Галерея</a>
+        <a class="nav__link is-active" href="characters.html" aria-current=page>Персонажи</a>
+        <a class="nav__link " href="bosses.html" >Боссы</a>
+        <a class="nav__link " href="worlds.html" >Миры</a>
+        <a class="nav__link " href="artifacts.html" >Артефакты</a>
+        <a class="nav__link " href="about.html" >О проекте</a>
+      </nav>
+      <div class="header-tools">
+        <button class="theme-toggle" type="button" aria-label="Переключить тему" aria-pressed="false" title="Переключить тему"><span class="theme-toggle__icon" aria-hidden="true">☾</span></button>
+      </div>
+    </div>
+  </header>
+<main id="main">
+<section class="collection page-wrap" aria-labelledby="collection-title">
+      <div class="collection__header">
+        <div class="collection__meta"><span>03 / ПЕРСОНАЖИ</span><span>BEYOND THE FOG</span></div>
+        <p class="eyebrow">ПЕРСОНАЖИ</p>
+        <h1 id="collection-title">Лица и силуэты</h1>
+        <p class="collection__intro">Герои, странники и хранители миров. Исследуйте, как костюм, форма и свет создают характер.</p>
+      </div>
+      <div class="collection-tools" data-collection-tools>
+        <div class="search-field"><label class="sr-only" for="archive-search">Поиск по архиву</label><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input id="archive-search" type="search" placeholder="Поиск по архиву" data-search autocomplete="off"><button class="search-clear" type="button" data-clear-search aria-label="Очистить поисковый запрос" title="Очистить" hidden>×</button></div>
+        <div class="filter-group" role="group" aria-label="Фильтр по игре">
+          <button type="button" class="filter-chip is-active" data-game-filter="all" aria-pressed="true">Все игры</button>
+          <button type="button" class="filter-chip" data-game-filter="dark-souls" aria-pressed="false">Dark Souls</button>
+          <button type="button" class="filter-chip" data-game-filter="elden-ring" aria-pressed="false">Elden Ring</button>
+        </div>
+        <span class="collection-tools__count" data-results-count aria-live="polite"></span>
+      </div>
+      
+      <div class="art-grid" data-art-grid data-collection="character"></div>
+      <p class="empty-state" data-empty hidden>По вашему запросу ничего не найдено. Попробуйте изменить фильтры.</p>
+      <p class="collection__footnote">Изображения принадлежат соответствующим правообладателям. Источники указаны в карточках работ.</p>
+    </section>
+</main>
+  <footer class="site-footer">
+    <div class="site-footer__main">
+      <a class="brand brand--footer" href="index.html" aria-label="Beyond the Fog — главная">
+        <span class="brand__sigil" aria-hidden="true"><i></i></span>
+        <span class="brand__text"><b>BEYOND</b><em>THE FOG</em></span>
+      </a>
+      <p class="site-footer__note">Неофициальный художественный архив по игровым мирам Dark Souls и Elden Ring.</p>
+      <a class="footer-link" href="about.html">О проекте <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 · BEYOND THE FOG</span>
+      <span>Все права на игровые материалы принадлежат их правообладателям.</span>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+</body>
+</html>

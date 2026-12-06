@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10100f">
+  <meta name="description" content="Неофициальный художественный архив по игровым мирам Dark Souls и Elden Ring.">
+  <title>Главная — Beyond the Fog</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script>
+    (() => {
+      try {
+        const saved = localStorage.getItem('btf-theme');
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+      } catch (error) { /* Тема по умолчанию остаётся тёмной. */ }
+    })();
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Перейти к содержанию</a>
+  <header class="site-header site-header--over-hero" data-header>
+    <div class="site-header__inner">
+      <a class="brand" href="index.html" aria-label="Beyond the Fog — главная">
+        <span class="brand__sigil" aria-hidden="true"><i></i></span>
+        <span class="brand__text"><b>BEYOND</b><em>THE FOG</em></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
+      <nav class="site-nav" id="main-nav" aria-label="Основная навигация">
+        <a class="nav__link is-active" href="index.html" aria-current=page>Главная</a>
+        <a class="nav__link " href="gallery.html" >Галерея</a>
+        <a class="nav__link " href="characters.html" >Персонажи</a>
+        <a class="nav__link " href="bosses.html" >Боссы</a>
+        <a class="nav__link " href="worlds.html" >Миры</a>
+        <a class="nav__link " href="artifacts.html" >Артефакты</a>
+        <a class="nav__link " href="about.html" >О проекте</a>
+      </nav>
+      <div class="header-tools">
+        <button class="theme-toggle" type="button" aria-label="Переключить тему" aria-pressed="false" title="Переключить тему"><span class="theme-toggle__icon" aria-hidden="true">☾</span></button>
+      </div>
+    </div>
+  </header>
+<main id="main">
+  <section class="hero hero--home" aria-labelledby="hero-title">
+    <img class="hero__image" src="assets/images/elden-ring/hero-betweenlands.jpg" alt="Путешественник перед руинами Междуземья под сиянием Древа Эрд" fetchpriority="high">
+    <div class="hero__veil"></div>
+    <div class="hero__content page-wrap">
+      <p class="eyebrow"><span class="eyebrow__rule"></span> НЕОФИЦИАЛЬНЫЙ ХУДОЖЕСТВЕННЫЙ АРХИВ</p>
+      <h1 id="hero-title">BEYOND<br><i>THE FOG</i></h1>
+      <p class="hero__lead">Визуальные миры <em>Dark Souls</em> и <em>Elden Ring</em> — от монументальных локаций до образов, которые остаются в памяти.</p>
+      <a class="button-link" href="gallery.html"><span>Открыть архив</span><b aria-hidden="true">↗</b></a>
+    </div>
+    <div class="hero__side-note"><span>01</span><i></i><span>АРХИВ</span></div>
+    <a class="hero__scroll" href="#worlds"><span class="hero__scroll-line"></span> ЛИСТАЙТЕ, ЧТОБЫ ИССЛЕДОВАТЬ</a>
+    <div class="hero__caption">DARK FANTASY <span>·</span> CONCEPT ART <span>·</span> WORLDBUILDING</div>
+  </section>
+
+  <section class="intro-band page-wrap" id="worlds">
+    <div class="intro-band__index">I / ДВЕ ВСЕЛЕННЫЕ</div>
+    <div class="intro-band__copy">
+      <p class="eyebrow">ВИЗУАЛЬНОЕ НАСЛЕДИЕ</p>
+      <h2>Две вселенные.<br><i>Одна сила образа.</i></h2>
+      <p>Архив объединяет художественные материалы двух серий FromSoftware: архитектуру, персонажей, боссов и предметный дизайн. Это не энциклопедия прохождения, а исследование визуального языка игр.</p>
+    </div>
+  </section>
+
+  <section class="world-showcase page-wrap" aria-label="Игровые вселенные">
+    <a class="world-panel world-panel--souls" href="gallery.html?game=dark-souls">
+      <img src="assets/images/dark-souls/high-wall-of-lothric.jpg" alt="Концепт-арт Высокой стены Лотрика из Dark Souls III" loading="lazy">
+      <span class="world-panel__shade"></span>
+      <span class="world-panel__meta">МИР ПЕПЛА <b>01</b></span>
+      <span class="world-panel__title">DARK<br>SOULS</span>
+      <span class="world-panel__desc">Королевства, охваченные угасанием. Камень, пламя и следы давно исчезнувших эпох.</span>
+      <span class="world-panel__action">Смотреть материалы <b>↗</b></span>
+    </a>
+    <a class="world-panel world-panel--elden" href="gallery.html?game=elden-ring">
+      <img src="assets/images/elden-ring/erdtree.jpg" alt="Официальный скриншот Elden Ring с Древом Эрд" loading="lazy">
+      <span class="world-panel__shade"></span>
+      <span class="world-panel__meta">МЕЖДУЗЕМЬЕ <b>02</b></span>
+      <span class="world-panel__title">ELDEN<br>RING</span>
+      <span class="world-panel__desc">Открытый мир мифов, золотого света, древних династий и разрушенного порядка.</span>
+      <span class="world-panel__action">Смотреть материалы <b>↗</b></span>
+    </a>
+  </section>
+
+  <section class="featured-section page-wrap">
+    <div class="section-heading">
+      <div><p class="eyebrow">ИЗБРАННОЕ · 03 РАБОТЫ</p><h2>Следы <i>вечности</i></h2></div>
+      <a class="text-link" href="gallery.html">Вся коллекция <span>↗</span></a>
+    </div>
+    <div class="featured-grid" data-featured-grid></div>
+  </section>
+
+  <section class="manifesto">
+    <div class="manifesto__inner page-wrap">
+      <p class="eyebrow">ЗА ПРЕДЕЛАМИ ТУМАНА</p>
+      <p class="manifesto__quote">«Мир раскрывается не сразу.<br><i>Его нужно разглядеть.»</i></p>
+      <div class="manifesto__foot"><span>АРХИВ ИЗОБРАЗИТЕЛЬНЫХ ОБРАЗОВ</span><a class="text-link" href="about.html">Принципы архива <b>↗</b></a></div>
+    </div>
+  </section>
+</main>
+  <footer class="site-footer">
+    <div class="site-footer__main">
+      <a class="brand brand--footer" href="index.html" aria-label="Beyond the Fog — главная">
+        <span class="brand__sigil" aria-hidden="true"><i></i></span>
+        <span class="brand__text"><b>BEYOND</b><em>THE FOG</em></span>
+      </a>
+      <p class="site-footer__note">Неофициальный художественный архив по игровым мирам Dark Souls и Elden Ring.</p>
+      <a class="footer-link" href="about.html">О проекте <span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="site-footer__bottom">
+      <span>© 2026 · BEYOND THE FOG</span>
+      <span>Все права на игровые материалы принадлежат их правообладателям.</span>
+      <a href="#top">Наверх ↑</a>
+    </div>
+  </footer>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+</body>
+</html>
